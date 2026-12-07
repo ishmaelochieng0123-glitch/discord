@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(135deg, green, orangered, yellow) ;
+}
+.code{
+    background:  rgb(36, 36, 37);
+    border-bottom: 15px;
+    color: white;
+    border-radius: 10px;
+    border-left: 14px;
+}
+.qrcode{
+    text-align: left;
+    margin-left: 400px;
+    margin-bottom: 90px;
+    border-left: 100px;
+}
